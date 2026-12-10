@@ -21,14 +21,14 @@ setup(
     description="Python driver for the Swimlane API",
     long_description=long_description,
     long_description_content_type="text/x-rst",
-    license='AGPLv3',
+    license="Apache License 2.0",
     install_requires=parse_requirements('./requirements.txt'),
     setup_requires=[
         'pytest-runner'
     ],
     tests_require=parse_requirements('./test-requirements.txt'),
     classifiers=[
-        "License :: OSI Approved :: GNU Affero General Public License v3",
+        "License :: OSI Approved :: Apache Software License",
         "Development Status :: 5 - Production/Stable",
         "Programming Language :: Python",
         "Programming Language :: Python :: 3.6",
